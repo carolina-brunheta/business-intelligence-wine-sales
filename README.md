@@ -84,4 +84,3 @@ Original operational datasets are not publicly distributed due to confidentialit
 
 Developed in 2026 as a collaborative academic project for Business Intelligence I and II, within the Master's in Information Management at NOVA IMS.
 
-**Team Members:** Carolina Brunheta, Carolina Santos, Catarina Lameira and Madalena Sebastião.
