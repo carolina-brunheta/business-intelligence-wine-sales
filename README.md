@@ -2,6 +2,14 @@
 
 ### An End-to-End Business Intelligence Solution with Microsoft Fabric, Power BI and Sales Forecasting
 
+<p align="center">
+  <img src="https://img.shields.io/badge/SQL-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Microsoft%20Fabric-150458?style=flat-square&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Power%20BI-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/DAX-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+</p>
+
 ## Project Overview
 
 This project presents an end-to-end Business Intelligence solution developed for Casa do Vinho, an anonymized Portuguese wine cooperative, as part of the Master's in Information Management at NOVA IMS.
@@ -65,12 +73,6 @@ The forecasting models used historical data from 2020–2024 to estimate Net Sal
 - **Data & Programming:** SQL, Python
 - **Predictive Analytics:** SARIMAX
 - **Methods:** ETL, Data Quality, Dimensional Modelling, Star Schema, Slowly Changing Dimensions
-
-## Repository Structure
-
-- `reports/` – Academic project reports.
-- `notebooks/` – Python notebooks used for sales forecasting.
-- `README.md` – Project overview and documentation.
 
 ## Data Confidentiality
 
